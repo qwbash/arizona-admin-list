@@ -52,15 +52,15 @@
     "id": 1918857,
     "name": "Concentracia_Insane",
     "level": 7,
-    "last_auth": "2026-12-02 00:59:19",
-    "last_auth_attempt": "2026-12-02 01:06:19"
+    "last_auth": "2026-12-27 16:02:33",
+    "last_auth_attempt": "2026-12-27 16:13:21"
   },
   {
     "id": 1568632,
     "name": "Dark_Ray",
     "level": 7,
-    "last_auth": "2026-12-26 21:41:21",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-29 20:13:46",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 421273,
@@ -94,22 +94,29 @@
     "id": 1856142,
     "name": "Ronaldinho_Messi",
     "level": 6,
-    "last_auth": "2026-12-25 22:33:51",
-    "last_auth_attempt": "2026-12-26 05:06:42"
+    "last_auth": "2026-12-29 21:01:55",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 1447100,
     "name": "Cad_Bane",
     "level": 6,
-    "last_auth": "2026-12-27 05:12:01",
-    "last_auth_attempt": "2026-12-27 05:20:09"
+    "last_auth": "2026-12-30 03:46:41",
+    "last_auth_attempt": "2026-12-30 03:54:49"
+  },
+  {
+    "id": 2101278,
+    "name": "Deduwka_Moroz",
+    "level": 5,
+    "last_auth": "2026-12-29 20:33:53",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 2084530,
     "name": "FFHelper_Bot",
     "level": 5,
-    "last_auth": "2026-12-27 05:09:00",
-    "last_auth_attempt": "2026-12-27 09:17:01"
+    "last_auth": "2026-12-30 05:09:01",
+    "last_auth_attempt": "2026-12-30 05:12:01"
   },
   {
     "id": 2081401,
@@ -129,8 +136,8 @@
     "id": 2061333,
     "name": "TarsBot",
     "level": 5,
-    "last_auth": "2026-12-27 08:38:16",
-    "last_auth_attempt": "2026-12-27 08:38:17"
+    "last_auth": "2026-12-30 05:09:10",
+    "last_auth_attempt": "2026-12-30 05:09:10"
   },
   {
     "id": 1951815,
@@ -143,15 +150,15 @@
     "id": 1873869,
     "name": "Demster_Loyden",
     "level": 5,
-    "last_auth": "2026-12-26 14:56:39",
-    "last_auth_attempt": "2026-12-27 05:07:47"
+    "last_auth": "2026-12-29 21:13:46",
+    "last_auth_attempt": "2026-12-30 05:07:38"
   },
   {
     "id": 1676315,
     "name": "Elias_Vinsetto",
     "level": 5,
-    "last_auth": "2026-12-22 01:51:16",
-    "last_auth_attempt": "2026-12-22 05:06:40"
+    "last_auth": "2026-12-29 20:00:09",
+    "last_auth_attempt": "2026-12-29 20:08:02"
   },
   {
     "id": 1672812,
@@ -164,8 +171,8 @@
     "id": 1473135,
     "name": "Eva_Vinnikova",
     "level": 5,
-    "last_auth": "2026-12-25 09:35:28",
-    "last_auth_attempt": "2026-12-26 05:06:42"
+    "last_auth": "2026-12-29 11:42:58",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 641521,
@@ -185,29 +192,29 @@
     "id": 323855,
     "name": "Cosmos_Unqureazz",
     "level": 5,
-    "last_auth": "2026-12-27 03:37:41",
-    "last_auth_attempt": "2026-12-27 05:07:48"
+    "last_auth": "2026-12-30 05:39:31",
+    "last_auth_attempt": "2026-12-30 05:39:32"
   },
   {
     "id": 129608,
     "name": "QueenBot",
     "level": 5,
-    "last_auth": "2026-12-27 06:19:22",
-    "last_auth_attempt": "2026-12-27 08:56:01"
+    "last_auth": "2026-12-29 06:19:33",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 1634,
     "name": "Legendary_Clown",
     "level": 5,
-    "last_auth": "2026-12-26 20:34:52",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-29 20:22:34",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 483,
     "name": "Richard_Rowland",
     "level": 5,
-    "last_auth": "2026-12-21 00:14:29",
-    "last_auth_attempt": "2026-12-21 00:29:28"
+    "last_auth": "2026-12-28 20:35:34",
+    "last_auth_attempt": "2026-12-28 20:50:41"
   },
   {
     "id": 2055794,
@@ -220,15 +227,15 @@
     "id": 2000146,
     "name": "Barkin_Fixwars",
     "level": 4,
-    "last_auth": "2026-12-26 16:47:29",
-    "last_auth_attempt": "2026-12-26 16:56:49"
+    "last_auth": "2026-12-29 20:34:50",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 1863781,
     "name": "Scott_Rosso",
     "level": 4,
-    "last_auth": "2026-12-27 09:11:19",
-    "last_auth_attempt": "2026-12-27 09:11:49"
+    "last_auth": "2026-12-29 22:11:25",
+    "last_auth_attempt": "2026-12-29 22:45:24"
   },
   {
     "id": 1801561,
@@ -241,57 +248,57 @@
     "id": 1661697,
     "name": "Bryus_Armed",
     "level": 4,
-    "last_auth": "2026-12-25 12:01:26",
-    "last_auth_attempt": "2026-12-26 05:06:42"
+    "last_auth": "2026-12-29 22:50:32",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 408887,
     "name": "Yeri_Velvet",
     "level": 4,
-    "last_auth": "2026-12-26 18:23:09",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-29 15:22:50",
+    "last_auth_attempt": "2026-12-29 15:56:32"
   },
   {
     "id": 406563,
     "name": "Oleg_Morkovkin",
     "level": 4,
-    "last_auth": "2026-12-27 00:22:51",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-29 16:30:08",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 248830,
     "name": "Danya_Arias",
     "level": 4,
-    "last_auth": "2026-12-26 19:31:40",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-28 19:28:01",
+    "last_auth_attempt": "2026-12-28 19:51:35"
   },
   {
     "id": 206388,
     "name": "Karam_Mambucha",
     "level": 4,
-    "last_auth": "2026-12-27 08:37:03",
-    "last_auth_attempt": "2026-12-27 08:41:01"
+    "last_auth": "2026-12-29 19:39:24",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 133029,
     "name": "Mason_Asher",
     "level": 4,
-    "last_auth": "2026-12-26 23:02:14",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-29 15:52:49",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 66837,
     "name": "Amadeo_Yager",
     "level": 4,
-    "last_auth": "2026-12-26 23:20:01",
-    "last_auth_attempt": "2026-12-26 23:33:59"
+    "last_auth": "2026-12-27 23:18:26",
+    "last_auth_attempt": "2026-12-29 19:20:17"
   },
   {
     "id": 1987120,
     "name": "Evgeniy_Vatcovski",
     "level": 3,
-    "last_auth": "2026-12-26 22:55:07",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-29 19:55:29",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 1941654,
@@ -311,8 +318,8 @@
     "id": 1787595,
     "name": "Noah_Reward",
     "level": 3,
-    "last_auth": "2026-12-26 19:43:13",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-29 16:36:38",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 1697577,
@@ -325,22 +332,22 @@
     "id": 1639361,
     "name": "Andrey_Labanov",
     "level": 3,
-    "last_auth": "2026-12-26 22:14:15",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-28 18:52:48",
+    "last_auth_attempt": "2026-12-29 05:06:53"
   },
   {
     "id": 906535,
     "name": "Danzo_Dio",
     "level": 3,
-    "last_auth": "2026-12-20 17:40:11",
-    "last_auth_attempt": "2026-12-20 17:46:46"
+    "last_auth": "2026-12-27 13:19:57",
+    "last_auth_attempt": "2026-12-27 13:44:31"
   },
   {
     "id": 240622,
     "name": "Renat_Pochatkov",
     "level": 3,
-    "last_auth": "2026-12-26 02:23:12",
-    "last_auth_attempt": "2026-12-26 05:08:03"
+    "last_auth": "2026-12-30 03:48:41",
+    "last_auth_attempt": "2026-12-30 05:07:38"
   },
   {
     "id": 20030,
@@ -360,43 +367,36 @@
     "id": 2075631,
     "name": "Kondrat_Gornov",
     "level": 2,
-    "last_auth": "2026-12-27 07:46:36",
-    "last_auth_attempt": "2026-12-27 08:28:01"
-  },
-  {
-    "id": 1948640,
-    "name": "Cole_Wond",
-    "level": 2,
-    "last_auth": "2026-12-27 08:51:18",
-    "last_auth_attempt": "2026-12-27 09:06:16"
+    "last_auth": "2026-12-30 03:16:34",
+    "last_auth_attempt": "2026-12-30 05:07:39"
   },
   {
     "id": 1823666,
     "name": "Enemy_Frost",
     "level": 2,
-    "last_auth": "2026-12-26 01:02:17",
-    "last_auth_attempt": "2026-12-26 01:10:31"
+    "last_auth": "2026-12-29 16:40:45",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 1421250,
     "name": "Rio_Grand",
     "level": 2,
-    "last_auth": "2026-12-26 18:20:35",
-    "last_auth_attempt": "2026-12-26 18:51:13"
+    "last_auth": "2026-12-29 21:05:32",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 1350049,
     "name": "Ilay_Reward",
     "level": 2,
-    "last_auth": "2026-12-26 18:19:57",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-29 16:18:26",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 1122660,
     "name": "Hinata_Kuniman",
     "level": 2,
-    "last_auth": "2026-12-26 20:19:45",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-29 23:45:55",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 916029,
@@ -409,78 +409,78 @@
     "id": 865966,
     "name": "Tailer_Reward",
     "level": 2,
-    "last_auth": "2026-12-25 20:18:36",
-    "last_auth_attempt": "2026-12-25 20:28:18"
+    "last_auth": "2026-12-30 00:19:35",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 767974,
     "name": "Adams_Benz",
     "level": 2,
-    "last_auth": "2026-12-27 00:21:09",
-    "last_auth_attempt": "2026-12-27 05:07:47"
+    "last_auth": "2026-12-30 01:30:21",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 718980,
     "name": "Skeez_Dizzy",
     "level": 2,
-    "last_auth": "2026-12-26 18:40:19",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-29 21:49:27",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 572902,
     "name": "Vladislav_Bebrikov",
     "level": 2,
-    "last_auth": "2026-12-27 00:49:31",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-28 16:58:47",
+    "last_auth_attempt": "2026-12-29 05:06:53"
   },
   {
     "id": 550102,
     "name": "Aladdin_Suker",
     "level": 2,
-    "last_auth": "2026-12-16 14:03:14",
-    "last_auth_attempt": "2026-12-16 14:18:55"
+    "last_auth": "2026-12-28 18:44:15",
+    "last_auth_attempt": "2026-12-29 05:06:53"
   },
   {
     "id": 500379,
     "name": "Mateo_Arias",
     "level": 2,
-    "last_auth": "2026-12-27 01:31:25",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-29 21:58:01",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 477265,
     "name": "Tempter_Lovely",
     "level": 2,
-    "last_auth": "2026-12-27 00:07:13",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-30 05:09:39",
+    "last_auth_attempt": "2026-12-30 05:25:12"
   },
   {
     "id": 435986,
     "name": "Diego_Bonus",
     "level": 2,
-    "last_auth": "2026-12-27 01:54:54",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-29 15:23:49",
+    "last_auth_attempt": "2026-12-29 15:32:36"
   },
   {
     "id": 374032,
     "name": "Borya_Arias",
     "level": 2,
-    "last_auth": "2026-12-27 02:04:20",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-29 19:24:40",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 249139,
     "name": "Montague_Worthington",
     "level": 2,
-    "last_auth": "2026-12-24 14:02:29",
-    "last_auth_attempt": "2026-12-25 05:05:49"
+    "last_auth": "2026-12-29 14:57:49",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 197429,
     "name": "Mysterion_Suspects",
     "level": 2,
-    "last_auth": "2026-12-26 23:00:22",
-    "last_auth_attempt": "2026-12-27 05:06:45"
+    "last_auth": "2026-12-29 21:15:22",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   },
   {
     "id": 99466,
@@ -507,7 +507,14 @@
     "id": 2033306,
     "name": "Justin_Goldenwize",
     "level": 1,
-    "last_auth": "2026-12-14 01:10:18",
-    "last_auth_attempt": "2026-12-14 01:33:41"
+    "last_auth": "2026-12-28 20:35:41",
+    "last_auth_attempt": "2026-12-28 20:54:42"
+  },
+  {
+    "id": 1955767,
+    "name": "Fluxxwave_Endless",
+    "level": 1,
+    "last_auth": "2026-12-29 23:07:50",
+    "last_auth_attempt": "2026-12-30 05:06:38"
   }
 ]
