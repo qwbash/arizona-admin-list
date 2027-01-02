@@ -31,8 +31,8 @@
     "id": 2629313,
     "name": "Hudo_Akatsuki",
     "level": 7,
-    "last_auth": "2026-12-30 19:14:47",
-    "last_auth_attempt": "2026-12-31 05:06:32"
+    "last_auth": "2027-01-01 22:49:15",
+    "last_auth_attempt": "2027-01-02 05:06:30"
   },
   {
     "id": 2616416,
@@ -52,8 +52,8 @@
     "id": 1133136,
     "name": "Carl_Coldvin",
     "level": 7,
-    "last_auth": "2026-12-23 18:16:42",
-    "last_auth_attempt": "2026-12-23 18:47:47"
+    "last_auth": "2027-01-02 13:42:39",
+    "last_auth_attempt": "2027-01-02 14:50:59"
   },
   {
     "id": 342746,
@@ -94,8 +94,8 @@
     "id": 2124417,
     "name": "Cad_Bane",
     "level": 6,
-    "last_auth": "2026-12-31 08:08:35",
-    "last_auth_attempt": "2026-12-31 08:16:40"
+    "last_auth": "2027-01-02 05:42:40",
+    "last_auth_attempt": "2027-01-02 05:50:44"
   },
   {
     "id": 1028307,
@@ -150,22 +150,22 @@
     "id": 1193773,
     "name": "Evgeniy_Shkott",
     "level": 5,
-    "last_auth": "2026-12-31 01:01:40",
-    "last_auth_attempt": "2026-12-31 01:20:45"
+    "last_auth": "2026-12-31 17:32:36",
+    "last_auth_attempt": "2027-01-01 19:24:07"
   },
   {
     "id": 1171042,
     "name": "Logan_Ralf",
     "level": 5,
-    "last_auth": "2026-12-31 11:47:08",
-    "last_auth_attempt": "2026-12-31 12:54:19"
+    "last_auth": "2027-01-01 21:58:57",
+    "last_auth_attempt": "2027-01-02 05:06:30"
   },
   {
     "id": 1148762,
     "name": "GlendaleBot",
     "level": 5,
-    "last_auth": "2026-12-31 05:07:15",
-    "last_auth_attempt": "2026-12-31 12:21:01"
+    "last_auth": "2027-01-02 05:07:12",
+    "last_auth_attempt": "2027-01-02 14:24:01"
   },
   {
     "id": 989259,
@@ -178,15 +178,15 @@
     "id": 843971,
     "name": "Girolamo_Velardi",
     "level": 5,
-    "last_auth": "2026-12-31 09:41:07",
-    "last_auth_attempt": "2026-12-31 12:31:35"
+    "last_auth": "2027-01-02 09:39:33",
+    "last_auth_attempt": "2027-01-02 11:23:46"
   },
   {
     "id": 695943,
     "name": "Seba_Mason",
     "level": 5,
-    "last_auth": "2026-12-31 12:18:40",
-    "last_auth_attempt": "2026-12-31 12:18:40"
+    "last_auth": "2027-01-01 12:39:50",
+    "last_auth_attempt": "2027-01-02 05:06:30"
   },
   {
     "id": 2743726,
@@ -213,22 +213,22 @@
     "id": 2708763,
     "name": "Moore_Genet",
     "level": 4,
-    "last_auth": "2026-12-30 20:27:17",
-    "last_auth_attempt": "2026-12-31 05:06:32"
+    "last_auth": "2027-01-01 14:57:00",
+    "last_auth_attempt": "2027-01-02 05:06:30"
   },
   {
     "id": 2685061,
     "name": "Alex_Yankee",
     "level": 4,
-    "last_auth": "2026-12-31 10:06:49",
-    "last_auth_attempt": "2026-12-31 10:15:01"
+    "last_auth": "2027-01-02 14:54:15",
+    "last_auth_attempt": "2027-01-02 14:54:15"
   },
   {
     "id": 2647008,
     "name": "Elias_Hertz",
     "level": 4,
-    "last_auth": "2026-12-30 21:50:53",
-    "last_auth_attempt": "2026-12-31 05:06:32"
+    "last_auth": "2027-01-02 13:03:20",
+    "last_auth_attempt": "2027-01-02 13:36:44"
   },
   {
     "id": 2542386,
@@ -238,32 +238,39 @@
     "last_auth_attempt": "2026-10-20 05:06:25"
   },
   {
+    "id": 2371510,
+    "name": "Godlike_Mercy",
+    "level": 4,
+    "last_auth": "2027-01-01 21:52:09",
+    "last_auth_attempt": "2027-01-02 05:06:30"
+  },
+  {
     "id": 1048373,
     "name": "Albik_Agurcov",
     "level": 4,
-    "last_auth": "2026-12-31 11:16:06",
-    "last_auth_attempt": "2026-12-31 11:37:38"
+    "last_auth": "2027-01-02 14:52:11",
+    "last_auth_attempt": "2027-01-02 14:54:01"
   },
   {
     "id": 665708,
     "name": "Max_Norol",
     "level": 4,
-    "last_auth": "2026-12-31 02:40:28",
-    "last_auth_attempt": "2026-12-31 05:06:32"
+    "last_auth": "2027-01-02 05:26:41",
+    "last_auth_attempt": "2027-01-02 06:00:26"
   },
   {
     "id": 627716,
     "name": "Easy_Takugawa",
     "level": 4,
-    "last_auth": "2026-12-31 00:50:00",
-    "last_auth_attempt": "2026-12-31 05:07:04"
+    "last_auth": "2027-01-01 17:01:43",
+    "last_auth_attempt": "2027-01-01 17:14:40"
   },
   {
     "id": 418310,
     "name": "Elijah_Kane",
     "level": 4,
-    "last_auth": "2026-12-31 11:59:24",
-    "last_auth_attempt": "2026-12-31 12:45:17"
+    "last_auth": "2027-01-01 19:04:41",
+    "last_auth_attempt": "2027-01-02 05:06:30"
   },
   {
     "id": 2748253,
@@ -276,22 +283,22 @@
     "id": 2748054,
     "name": "Money_Savage",
     "level": 3,
-    "last_auth": "2026-12-28 14:32:39",
-    "last_auth_attempt": "2026-12-29 05:05:27"
+    "last_auth": "2027-01-01 22:34:20",
+    "last_auth_attempt": "2027-01-02 05:06:30"
   },
   {
     "id": 1706026,
     "name": "Ben_Haki",
     "level": 3,
-    "last_auth": "2026-12-31 12:46:29",
-    "last_auth_attempt": "2026-12-31 12:46:29"
+    "last_auth": "2027-01-02 10:35:24",
+    "last_auth_attempt": "2027-01-02 11:22:02"
   },
   {
     "id": 1047580,
     "name": "Maras_McCandy",
     "level": 3,
-    "last_auth": "2026-12-31 12:54:49",
-    "last_auth_attempt": "2026-12-31 12:54:49"
+    "last_auth": "2027-01-02 14:51:49",
+    "last_auth_attempt": "2027-01-02 14:51:49"
   },
   {
     "id": 687686,
@@ -304,15 +311,15 @@
     "id": 580806,
     "name": "Denus_Hokage",
     "level": 3,
-    "last_auth": "2026-12-31 12:27:27",
-    "last_auth_attempt": "2026-12-31 12:30:55"
+    "last_auth": "2027-01-01 22:28:24",
+    "last_auth_attempt": "2027-01-02 05:06:30"
   },
   {
     "id": 551943,
     "name": "Louis_Monopoly",
     "level": 3,
-    "last_auth": "2026-12-30 23:36:08",
-    "last_auth_attempt": "2026-12-31 05:06:32"
+    "last_auth": "2027-01-02 02:29:23",
+    "last_auth_attempt": "2027-01-02 05:06:30"
   },
   {
     "id": 345138,
@@ -325,8 +332,8 @@
     "id": 2740741,
     "name": "Mesh_Inside",
     "level": 2,
-    "last_auth": "2026-12-31 10:00:06",
-    "last_auth_attempt": "2026-12-31 10:27:27"
+    "last_auth": "2027-01-02 14:17:31",
+    "last_auth_attempt": "2027-01-02 14:17:32"
   },
   {
     "id": 2733943,
@@ -346,15 +353,15 @@
     "id": 983865,
     "name": "Aoto_Revengee",
     "level": 2,
-    "last_auth": "2026-12-31 11:37:43",
-    "last_auth_attempt": "2026-12-31 12:09:24"
+    "last_auth": "2027-01-01 22:50:30",
+    "last_auth_attempt": "2027-01-02 05:06:30"
   },
   {
     "id": 771363,
     "name": "Saer_Inside",
     "level": 2,
-    "last_auth": "2026-12-31 12:44:56",
-    "last_auth_attempt": "2026-12-31 12:44:56"
+    "last_auth": "2026-12-31 20:18:48",
+    "last_auth_attempt": "2027-01-01 05:05:34"
   },
   {
     "id": 687842,
@@ -374,22 +381,22 @@
     "id": 2569803,
     "name": "Drake_Hollow",
     "level": 1,
-    "last_auth": "2026-12-31 07:01:17",
-    "last_auth_attempt": "2026-12-31 07:11:01"
+    "last_auth": "2027-01-02 13:43:41",
+    "last_auth_attempt": "2027-01-02 14:17:01"
   },
   {
     "id": 1186852,
     "name": "Satoshi_Sodome",
     "level": 1,
-    "last_auth": "2026-12-30 16:43:04",
-    "last_auth_attempt": "2026-12-31 05:06:32"
+    "last_auth": "2027-01-02 13:04:01",
+    "last_auth_attempt": "2027-01-02 14:52:52"
   },
   {
     "id": 205934,
     "name": "Quentin_Sodome",
     "level": 1,
-    "last_auth": "2026-12-30 16:10:45",
-    "last_auth_attempt": "2026-12-31 05:06:32"
+    "last_auth": "2027-01-02 12:39:10",
+    "last_auth_attempt": "2027-01-02 14:53:26"
   },
   {
     "id": 5828,
